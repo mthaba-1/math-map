@@ -2,7 +2,7 @@
 
 A question-led course that connects basic arithmetic to university mathematics. This is the 33-lesson release: six foundations lessons, 21 university starter lessons, and six follow-ups. Each lesson has a short silent video with a text transcript and an interactive exercise. The branch map explains how questions connect; the course plan gives direct access to each lesson.
 
-**Live demo:** [Math Map: 33 Lessons](https://files.instinct.com/bn0hmf6umb6y-math-map-33-lessons)
+**Live demo:** [Math Map](https://mthaba-1.github.io/math-map/)
 
 ## Run it locally
 
